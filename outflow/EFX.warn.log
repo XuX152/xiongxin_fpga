@@ -1,0 +1,794 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 02, 2026 00:08:08
+///////////////////////////////////
+
+[EFX-0011 VERI-WARNING] port 'probe1' remains unconnected for this instance (VERI-1927) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:151)
+[EFX-0011 VERI-WARNING] port 'probe7' remains unconnected for this instance (VERI-1927) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:204)
+[EFX-0011 VERI-WARNING] port 'probe18' remains unconnected for this instance (VERI-1927) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:290)
+[EFX-0011 VERI-WARNING] input port 'probe1[0]' remains unconnected for this instance (VDB-1053) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0011 VERI-WARNING] input port 'probe7[0]' remains unconnected for this instance (VDB-1053) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:176)
+[EFX-0011 VERI-WARNING] input port 'probe18[0]' remains unconnected for this instance (VDB-1053) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:251)
+[EFX-0200 WARNING] Removing redundant signal : compared_in[0]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5690)
+[EFX-0200 WARNING] Removing redundant signal : mask_in[0]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5691)
+[EFX-0200 WARNING] Removing redundant signal : trigger_in. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5901)
+[EFX-0200 WARNING] Removing redundant signal : clk. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:4726)
+[EFX-0200 WARNING] Removing redundant signal : full. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:4780)
+[EFX-0200 WARNING] Removing redundant signal : shift_i. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5050)
+[EFX-0200 WARNING] Removing redundant signal : trig_out. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5067)
+[EFX-0200 WARNING] Removing redundant signal : trig_out_ack. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5068)
+[EFX-0200 WARNING] Removing redundant signal : bscan_DRCK. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:1209)
+[EFX-0200 WARNING] Removing redundant signal : bscan_RESET. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:1210)
+[EFX-0200 WARNING] Removing redundant signal : bscan_RUNTEST. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:1211)
+[EFX-0200 WARNING] Removing redundant signal : bscan_SEL. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:1212)
+[EFX-0200 WARNING] Removing redundant signal : bscan_TMS. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:1216)
+[EFX-0200 WARNING] Removing redundant signal : trig_in_ack. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:1228)
+[EFX-0200 WARNING] Removing redundant signal : mux_capture_cmp[0]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:3647)
+[EFX-0200 WARNING] Removing redundant signal : trigger_in. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5901)
+[EFX-0200 WARNING] Removing redundant signal : full. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:4780)
+[EFX-0200 WARNING] Removing redundant signal : shift_i. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5050)
+[EFX-0200 WARNING] Removing redundant signal : trig_out. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5067)
+[EFX-0200 WARNING] Removing redundant signal : trig_out_ack. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:5068)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe1[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe2[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe3[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe4[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe5[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe6[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe7[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe8[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe9[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'la0.probe10[0]'. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:129)
+[EFX-0011 VERI-WARNING] Input/inout port bscan_DRCK is unconnected. Place and route may remove this unconnected port. (VDB-8003) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:17)
+[EFX-0011 VERI-WARNING] Input/inout port bscan_RUNTEST is unconnected. Place and route may remove this unconnected port. (VDB-8003) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:19)
+[EFX-0011 VERI-WARNING] Input/inout port bscan_TMS is unconnected. Place and route may remove this unconnected port. (VDB-8003) (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test/work_dbg/debug_top.v:24)
+[EFX-0011 VERI-WARNING] Found 3 warnings in the post-synthesis netlist. 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 02, 2026 00:08:20
+///////////////////////////////////
+
+[EFX-0256 WARNING] The primary output port 'jtag_inst1_TDO' wire 'jtag_inst1_TDO' is not driven.
+[EFX-0256 WARNING] The primary output port 'jtag_inst2_TDO' wire 'jtag_inst2_TDO' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[32]' wire 'axi1_ARADDR[32]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[31]' wire 'axi1_ARADDR[31]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[30]' wire 'axi1_ARADDR[30]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[29]' wire 'axi1_ARADDR[29]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[28]' wire 'axi1_ARADDR[28]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[27]' wire 'axi1_ARADDR[27]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[26]' wire 'axi1_ARADDR[26]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[25]' wire 'axi1_ARADDR[25]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[24]' wire 'axi1_ARADDR[24]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[23]' wire 'axi1_ARADDR[23]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[22]' wire 'axi1_ARADDR[22]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[21]' wire 'axi1_ARADDR[21]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[20]' wire 'axi1_ARADDR[20]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[19]' wire 'axi1_ARADDR[19]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[18]' wire 'axi1_ARADDR[18]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[17]' wire 'axi1_ARADDR[17]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[16]' wire 'axi1_ARADDR[16]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[15]' wire 'axi1_ARADDR[15]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[14]' wire 'axi1_ARADDR[14]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[13]' wire 'axi1_ARADDR[13]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[12]' wire 'axi1_ARADDR[12]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[11]' wire 'axi1_ARADDR[11]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[10]' wire 'axi1_ARADDR[10]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[9]' wire 'axi1_ARADDR[9]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[8]' wire 'axi1_ARADDR[8]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[7]' wire 'axi1_ARADDR[7]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[6]' wire 'axi1_ARADDR[6]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[5]' wire 'axi1_ARADDR[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[4]' wire 'axi1_ARADDR[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[3]' wire 'axi1_ARADDR[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[2]' wire 'axi1_ARADDR[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[1]' wire 'axi1_ARADDR[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARADDR[0]' wire 'axi1_ARADDR[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_ARAPCMD' wire 'axi0_ARAPCMD' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARAPCMD' wire 'axi1_ARAPCMD' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARBURST[1]' wire 'axi1_ARBURST[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARBURST[0]' wire 'axi1_ARBURST[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARID[5]' wire 'axi1_ARID[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARID[4]' wire 'axi1_ARID[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARID[3]' wire 'axi1_ARID[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARID[2]' wire 'axi1_ARID[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARID[1]' wire 'axi1_ARID[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARID[0]' wire 'axi1_ARID[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[7]' wire 'axi1_ARLEN[7]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[6]' wire 'axi1_ARLEN[6]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[5]' wire 'axi1_ARLEN[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[4]' wire 'axi1_ARLEN[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[3]' wire 'axi1_ARLEN[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[2]' wire 'axi1_ARLEN[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[1]' wire 'axi1_ARLEN[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLEN[0]' wire 'axi1_ARLEN[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARLOCK' wire 'axi1_ARLOCK' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_ARQOS' wire 'axi0_ARQOS' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARQOS' wire 'axi1_ARQOS' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARSIZE[2]' wire 'axi1_ARSIZE[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARSIZE[1]' wire 'axi1_ARSIZE[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARSIZE[0]' wire 'axi1_ARSIZE[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_ARVALID' wire 'axi1_ARVALID' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[32]' wire 'axi1_AWADDR[32]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[31]' wire 'axi1_AWADDR[31]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[30]' wire 'axi1_AWADDR[30]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[29]' wire 'axi1_AWADDR[29]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[28]' wire 'axi1_AWADDR[28]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[27]' wire 'axi1_AWADDR[27]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[26]' wire 'axi1_AWADDR[26]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[25]' wire 'axi1_AWADDR[25]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[24]' wire 'axi1_AWADDR[24]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[23]' wire 'axi1_AWADDR[23]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[22]' wire 'axi1_AWADDR[22]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[21]' wire 'axi1_AWADDR[21]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[20]' wire 'axi1_AWADDR[20]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[19]' wire 'axi1_AWADDR[19]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[18]' wire 'axi1_AWADDR[18]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[17]' wire 'axi1_AWADDR[17]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[16]' wire 'axi1_AWADDR[16]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[15]' wire 'axi1_AWADDR[15]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[14]' wire 'axi1_AWADDR[14]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[13]' wire 'axi1_AWADDR[13]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[12]' wire 'axi1_AWADDR[12]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[11]' wire 'axi1_AWADDR[11]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[10]' wire 'axi1_AWADDR[10]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[9]' wire 'axi1_AWADDR[9]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[8]' wire 'axi1_AWADDR[8]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[7]' wire 'axi1_AWADDR[7]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[6]' wire 'axi1_AWADDR[6]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[5]' wire 'axi1_AWADDR[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[4]' wire 'axi1_AWADDR[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[3]' wire 'axi1_AWADDR[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[2]' wire 'axi1_AWADDR[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[1]' wire 'axi1_AWADDR[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWADDR[0]' wire 'axi1_AWADDR[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWALLSTRB' wire 'axi0_AWALLSTRB' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWALLSTRB' wire 'axi1_AWALLSTRB' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWAPCMD' wire 'axi0_AWAPCMD' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWAPCMD' wire 'axi1_AWAPCMD' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWBURST[1]' wire 'axi1_AWBURST[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWBURST[0]' wire 'axi1_AWBURST[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWCACHE[3]' wire 'axi0_AWCACHE[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWCACHE[2]' wire 'axi0_AWCACHE[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWCACHE[1]' wire 'axi0_AWCACHE[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWCACHE[0]' wire 'axi0_AWCACHE[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWCACHE[3]' wire 'axi1_AWCACHE[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWCACHE[2]' wire 'axi1_AWCACHE[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWCACHE[1]' wire 'axi1_AWCACHE[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWCACHE[0]' wire 'axi1_AWCACHE[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWCOBUF' wire 'axi0_AWCOBUF' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWCOBUF' wire 'axi1_AWCOBUF' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWID[5]' wire 'axi1_AWID[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWID[4]' wire 'axi1_AWID[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWID[3]' wire 'axi1_AWID[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWID[2]' wire 'axi1_AWID[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWID[1]' wire 'axi1_AWID[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWID[0]' wire 'axi1_AWID[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[7]' wire 'axi1_AWLEN[7]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[6]' wire 'axi1_AWLEN[6]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[5]' wire 'axi1_AWLEN[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[4]' wire 'axi1_AWLEN[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[3]' wire 'axi1_AWLEN[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[2]' wire 'axi1_AWLEN[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[1]' wire 'axi1_AWLEN[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLEN[0]' wire 'axi1_AWLEN[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWLOCK' wire 'axi1_AWLOCK' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi0_AWQOS' wire 'axi0_AWQOS' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWQOS' wire 'axi1_AWQOS' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWSIZE[2]' wire 'axi1_AWSIZE[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWSIZE[1]' wire 'axi1_AWSIZE[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWSIZE[0]' wire 'axi1_AWSIZE[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_AWVALID' wire 'axi1_AWVALID' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_BREADY' wire 'axi1_BREADY' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_RREADY' wire 'axi1_RREADY' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[511]' wire 'axi1_WDATA[511]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[510]' wire 'axi1_WDATA[510]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[509]' wire 'axi1_WDATA[509]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[508]' wire 'axi1_WDATA[508]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[507]' wire 'axi1_WDATA[507]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[506]' wire 'axi1_WDATA[506]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[505]' wire 'axi1_WDATA[505]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[504]' wire 'axi1_WDATA[504]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[503]' wire 'axi1_WDATA[503]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[502]' wire 'axi1_WDATA[502]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[501]' wire 'axi1_WDATA[501]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[500]' wire 'axi1_WDATA[500]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[499]' wire 'axi1_WDATA[499]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[498]' wire 'axi1_WDATA[498]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[497]' wire 'axi1_WDATA[497]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[496]' wire 'axi1_WDATA[496]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[495]' wire 'axi1_WDATA[495]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[494]' wire 'axi1_WDATA[494]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[493]' wire 'axi1_WDATA[493]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[492]' wire 'axi1_WDATA[492]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[491]' wire 'axi1_WDATA[491]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[490]' wire 'axi1_WDATA[490]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[489]' wire 'axi1_WDATA[489]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[488]' wire 'axi1_WDATA[488]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[487]' wire 'axi1_WDATA[487]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[486]' wire 'axi1_WDATA[486]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[485]' wire 'axi1_WDATA[485]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[484]' wire 'axi1_WDATA[484]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[483]' wire 'axi1_WDATA[483]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[482]' wire 'axi1_WDATA[482]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[481]' wire 'axi1_WDATA[481]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[480]' wire 'axi1_WDATA[480]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[479]' wire 'axi1_WDATA[479]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[478]' wire 'axi1_WDATA[478]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[477]' wire 'axi1_WDATA[477]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[476]' wire 'axi1_WDATA[476]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[475]' wire 'axi1_WDATA[475]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[474]' wire 'axi1_WDATA[474]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[473]' wire 'axi1_WDATA[473]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[472]' wire 'axi1_WDATA[472]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[471]' wire 'axi1_WDATA[471]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[470]' wire 'axi1_WDATA[470]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[469]' wire 'axi1_WDATA[469]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[468]' wire 'axi1_WDATA[468]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[467]' wire 'axi1_WDATA[467]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[466]' wire 'axi1_WDATA[466]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[465]' wire 'axi1_WDATA[465]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[464]' wire 'axi1_WDATA[464]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[463]' wire 'axi1_WDATA[463]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[462]' wire 'axi1_WDATA[462]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[461]' wire 'axi1_WDATA[461]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[460]' wire 'axi1_WDATA[460]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[459]' wire 'axi1_WDATA[459]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[458]' wire 'axi1_WDATA[458]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[457]' wire 'axi1_WDATA[457]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[456]' wire 'axi1_WDATA[456]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[455]' wire 'axi1_WDATA[455]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[454]' wire 'axi1_WDATA[454]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[453]' wire 'axi1_WDATA[453]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[452]' wire 'axi1_WDATA[452]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[451]' wire 'axi1_WDATA[451]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[450]' wire 'axi1_WDATA[450]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[449]' wire 'axi1_WDATA[449]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[448]' wire 'axi1_WDATA[448]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[447]' wire 'axi1_WDATA[447]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[446]' wire 'axi1_WDATA[446]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[445]' wire 'axi1_WDATA[445]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[444]' wire 'axi1_WDATA[444]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[443]' wire 'axi1_WDATA[443]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[442]' wire 'axi1_WDATA[442]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[441]' wire 'axi1_WDATA[441]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[440]' wire 'axi1_WDATA[440]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[439]' wire 'axi1_WDATA[439]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[438]' wire 'axi1_WDATA[438]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[437]' wire 'axi1_WDATA[437]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[436]' wire 'axi1_WDATA[436]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[435]' wire 'axi1_WDATA[435]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[434]' wire 'axi1_WDATA[434]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[433]' wire 'axi1_WDATA[433]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[432]' wire 'axi1_WDATA[432]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[431]' wire 'axi1_WDATA[431]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[430]' wire 'axi1_WDATA[430]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[429]' wire 'axi1_WDATA[429]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[428]' wire 'axi1_WDATA[428]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[427]' wire 'axi1_WDATA[427]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[426]' wire 'axi1_WDATA[426]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[425]' wire 'axi1_WDATA[425]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[424]' wire 'axi1_WDATA[424]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[423]' wire 'axi1_WDATA[423]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[422]' wire 'axi1_WDATA[422]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[421]' wire 'axi1_WDATA[421]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[420]' wire 'axi1_WDATA[420]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[419]' wire 'axi1_WDATA[419]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[418]' wire 'axi1_WDATA[418]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[417]' wire 'axi1_WDATA[417]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[416]' wire 'axi1_WDATA[416]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[415]' wire 'axi1_WDATA[415]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[414]' wire 'axi1_WDATA[414]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[413]' wire 'axi1_WDATA[413]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[412]' wire 'axi1_WDATA[412]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[411]' wire 'axi1_WDATA[411]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[410]' wire 'axi1_WDATA[410]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[409]' wire 'axi1_WDATA[409]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[408]' wire 'axi1_WDATA[408]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[407]' wire 'axi1_WDATA[407]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[406]' wire 'axi1_WDATA[406]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[405]' wire 'axi1_WDATA[405]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[404]' wire 'axi1_WDATA[404]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[403]' wire 'axi1_WDATA[403]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[402]' wire 'axi1_WDATA[402]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[401]' wire 'axi1_WDATA[401]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[400]' wire 'axi1_WDATA[400]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[399]' wire 'axi1_WDATA[399]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[398]' wire 'axi1_WDATA[398]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[397]' wire 'axi1_WDATA[397]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[396]' wire 'axi1_WDATA[396]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[395]' wire 'axi1_WDATA[395]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[394]' wire 'axi1_WDATA[394]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[393]' wire 'axi1_WDATA[393]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[392]' wire 'axi1_WDATA[392]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[391]' wire 'axi1_WDATA[391]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[390]' wire 'axi1_WDATA[390]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[389]' wire 'axi1_WDATA[389]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[388]' wire 'axi1_WDATA[388]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[387]' wire 'axi1_WDATA[387]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[386]' wire 'axi1_WDATA[386]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[385]' wire 'axi1_WDATA[385]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[384]' wire 'axi1_WDATA[384]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[383]' wire 'axi1_WDATA[383]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[382]' wire 'axi1_WDATA[382]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[381]' wire 'axi1_WDATA[381]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[380]' wire 'axi1_WDATA[380]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[379]' wire 'axi1_WDATA[379]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[378]' wire 'axi1_WDATA[378]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[377]' wire 'axi1_WDATA[377]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[376]' wire 'axi1_WDATA[376]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[375]' wire 'axi1_WDATA[375]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[374]' wire 'axi1_WDATA[374]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[373]' wire 'axi1_WDATA[373]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[372]' wire 'axi1_WDATA[372]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[371]' wire 'axi1_WDATA[371]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[370]' wire 'axi1_WDATA[370]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[369]' wire 'axi1_WDATA[369]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[368]' wire 'axi1_WDATA[368]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[367]' wire 'axi1_WDATA[367]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[366]' wire 'axi1_WDATA[366]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[365]' wire 'axi1_WDATA[365]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[364]' wire 'axi1_WDATA[364]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[363]' wire 'axi1_WDATA[363]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[362]' wire 'axi1_WDATA[362]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[361]' wire 'axi1_WDATA[361]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[360]' wire 'axi1_WDATA[360]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[359]' wire 'axi1_WDATA[359]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[358]' wire 'axi1_WDATA[358]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[357]' wire 'axi1_WDATA[357]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[356]' wire 'axi1_WDATA[356]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[355]' wire 'axi1_WDATA[355]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[354]' wire 'axi1_WDATA[354]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[353]' wire 'axi1_WDATA[353]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[352]' wire 'axi1_WDATA[352]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[351]' wire 'axi1_WDATA[351]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[350]' wire 'axi1_WDATA[350]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[349]' wire 'axi1_WDATA[349]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[348]' wire 'axi1_WDATA[348]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[347]' wire 'axi1_WDATA[347]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[346]' wire 'axi1_WDATA[346]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[345]' wire 'axi1_WDATA[345]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[344]' wire 'axi1_WDATA[344]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[343]' wire 'axi1_WDATA[343]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[342]' wire 'axi1_WDATA[342]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[341]' wire 'axi1_WDATA[341]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[340]' wire 'axi1_WDATA[340]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[339]' wire 'axi1_WDATA[339]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[338]' wire 'axi1_WDATA[338]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[337]' wire 'axi1_WDATA[337]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[336]' wire 'axi1_WDATA[336]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[335]' wire 'axi1_WDATA[335]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[334]' wire 'axi1_WDATA[334]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[333]' wire 'axi1_WDATA[333]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[332]' wire 'axi1_WDATA[332]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[331]' wire 'axi1_WDATA[331]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[330]' wire 'axi1_WDATA[330]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[329]' wire 'axi1_WDATA[329]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[328]' wire 'axi1_WDATA[328]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[327]' wire 'axi1_WDATA[327]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[326]' wire 'axi1_WDATA[326]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[325]' wire 'axi1_WDATA[325]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[324]' wire 'axi1_WDATA[324]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[323]' wire 'axi1_WDATA[323]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[322]' wire 'axi1_WDATA[322]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[321]' wire 'axi1_WDATA[321]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[320]' wire 'axi1_WDATA[320]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[319]' wire 'axi1_WDATA[319]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[318]' wire 'axi1_WDATA[318]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[317]' wire 'axi1_WDATA[317]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[316]' wire 'axi1_WDATA[316]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[315]' wire 'axi1_WDATA[315]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[314]' wire 'axi1_WDATA[314]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[313]' wire 'axi1_WDATA[313]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[312]' wire 'axi1_WDATA[312]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[311]' wire 'axi1_WDATA[311]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[310]' wire 'axi1_WDATA[310]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[309]' wire 'axi1_WDATA[309]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[308]' wire 'axi1_WDATA[308]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[307]' wire 'axi1_WDATA[307]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[306]' wire 'axi1_WDATA[306]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[305]' wire 'axi1_WDATA[305]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[304]' wire 'axi1_WDATA[304]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[303]' wire 'axi1_WDATA[303]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[302]' wire 'axi1_WDATA[302]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[301]' wire 'axi1_WDATA[301]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[300]' wire 'axi1_WDATA[300]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[299]' wire 'axi1_WDATA[299]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[298]' wire 'axi1_WDATA[298]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[297]' wire 'axi1_WDATA[297]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[296]' wire 'axi1_WDATA[296]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[295]' wire 'axi1_WDATA[295]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[294]' wire 'axi1_WDATA[294]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[293]' wire 'axi1_WDATA[293]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[292]' wire 'axi1_WDATA[292]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[291]' wire 'axi1_WDATA[291]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[290]' wire 'axi1_WDATA[290]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[289]' wire 'axi1_WDATA[289]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[288]' wire 'axi1_WDATA[288]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[287]' wire 'axi1_WDATA[287]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[286]' wire 'axi1_WDATA[286]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[285]' wire 'axi1_WDATA[285]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[284]' wire 'axi1_WDATA[284]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[283]' wire 'axi1_WDATA[283]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[282]' wire 'axi1_WDATA[282]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[281]' wire 'axi1_WDATA[281]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[280]' wire 'axi1_WDATA[280]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[279]' wire 'axi1_WDATA[279]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[278]' wire 'axi1_WDATA[278]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[277]' wire 'axi1_WDATA[277]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[276]' wire 'axi1_WDATA[276]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[275]' wire 'axi1_WDATA[275]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[274]' wire 'axi1_WDATA[274]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[273]' wire 'axi1_WDATA[273]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[272]' wire 'axi1_WDATA[272]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[271]' wire 'axi1_WDATA[271]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[270]' wire 'axi1_WDATA[270]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[269]' wire 'axi1_WDATA[269]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[268]' wire 'axi1_WDATA[268]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[267]' wire 'axi1_WDATA[267]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[266]' wire 'axi1_WDATA[266]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[265]' wire 'axi1_WDATA[265]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[264]' wire 'axi1_WDATA[264]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[263]' wire 'axi1_WDATA[263]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[262]' wire 'axi1_WDATA[262]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[261]' wire 'axi1_WDATA[261]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[260]' wire 'axi1_WDATA[260]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[259]' wire 'axi1_WDATA[259]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[258]' wire 'axi1_WDATA[258]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[257]' wire 'axi1_WDATA[257]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[256]' wire 'axi1_WDATA[256]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[255]' wire 'axi1_WDATA[255]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[254]' wire 'axi1_WDATA[254]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[253]' wire 'axi1_WDATA[253]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[252]' wire 'axi1_WDATA[252]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[251]' wire 'axi1_WDATA[251]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[250]' wire 'axi1_WDATA[250]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[249]' wire 'axi1_WDATA[249]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[248]' wire 'axi1_WDATA[248]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[247]' wire 'axi1_WDATA[247]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[246]' wire 'axi1_WDATA[246]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[245]' wire 'axi1_WDATA[245]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[244]' wire 'axi1_WDATA[244]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[243]' wire 'axi1_WDATA[243]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[242]' wire 'axi1_WDATA[242]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[241]' wire 'axi1_WDATA[241]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[240]' wire 'axi1_WDATA[240]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[239]' wire 'axi1_WDATA[239]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[238]' wire 'axi1_WDATA[238]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[237]' wire 'axi1_WDATA[237]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[236]' wire 'axi1_WDATA[236]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[235]' wire 'axi1_WDATA[235]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[234]' wire 'axi1_WDATA[234]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[233]' wire 'axi1_WDATA[233]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[232]' wire 'axi1_WDATA[232]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[231]' wire 'axi1_WDATA[231]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[230]' wire 'axi1_WDATA[230]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[229]' wire 'axi1_WDATA[229]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[228]' wire 'axi1_WDATA[228]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[227]' wire 'axi1_WDATA[227]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[226]' wire 'axi1_WDATA[226]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[225]' wire 'axi1_WDATA[225]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[224]' wire 'axi1_WDATA[224]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[223]' wire 'axi1_WDATA[223]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[222]' wire 'axi1_WDATA[222]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[221]' wire 'axi1_WDATA[221]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[220]' wire 'axi1_WDATA[220]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[219]' wire 'axi1_WDATA[219]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[218]' wire 'axi1_WDATA[218]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[217]' wire 'axi1_WDATA[217]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[216]' wire 'axi1_WDATA[216]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[215]' wire 'axi1_WDATA[215]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[214]' wire 'axi1_WDATA[214]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[213]' wire 'axi1_WDATA[213]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[212]' wire 'axi1_WDATA[212]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[211]' wire 'axi1_WDATA[211]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[210]' wire 'axi1_WDATA[210]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[209]' wire 'axi1_WDATA[209]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[208]' wire 'axi1_WDATA[208]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[207]' wire 'axi1_WDATA[207]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[206]' wire 'axi1_WDATA[206]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[205]' wire 'axi1_WDATA[205]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[204]' wire 'axi1_WDATA[204]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[203]' wire 'axi1_WDATA[203]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[202]' wire 'axi1_WDATA[202]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[201]' wire 'axi1_WDATA[201]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[200]' wire 'axi1_WDATA[200]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[199]' wire 'axi1_WDATA[199]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[198]' wire 'axi1_WDATA[198]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[197]' wire 'axi1_WDATA[197]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[196]' wire 'axi1_WDATA[196]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[195]' wire 'axi1_WDATA[195]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[194]' wire 'axi1_WDATA[194]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[193]' wire 'axi1_WDATA[193]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[192]' wire 'axi1_WDATA[192]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[191]' wire 'axi1_WDATA[191]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[190]' wire 'axi1_WDATA[190]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[189]' wire 'axi1_WDATA[189]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[188]' wire 'axi1_WDATA[188]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[187]' wire 'axi1_WDATA[187]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[186]' wire 'axi1_WDATA[186]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[185]' wire 'axi1_WDATA[185]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[184]' wire 'axi1_WDATA[184]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[183]' wire 'axi1_WDATA[183]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[182]' wire 'axi1_WDATA[182]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[181]' wire 'axi1_WDATA[181]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[180]' wire 'axi1_WDATA[180]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[179]' wire 'axi1_WDATA[179]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[178]' wire 'axi1_WDATA[178]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[177]' wire 'axi1_WDATA[177]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[176]' wire 'axi1_WDATA[176]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[175]' wire 'axi1_WDATA[175]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[174]' wire 'axi1_WDATA[174]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[173]' wire 'axi1_WDATA[173]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[172]' wire 'axi1_WDATA[172]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[171]' wire 'axi1_WDATA[171]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[170]' wire 'axi1_WDATA[170]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[169]' wire 'axi1_WDATA[169]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[168]' wire 'axi1_WDATA[168]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[167]' wire 'axi1_WDATA[167]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[166]' wire 'axi1_WDATA[166]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[165]' wire 'axi1_WDATA[165]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[164]' wire 'axi1_WDATA[164]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[163]' wire 'axi1_WDATA[163]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[162]' wire 'axi1_WDATA[162]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[161]' wire 'axi1_WDATA[161]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[160]' wire 'axi1_WDATA[160]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[159]' wire 'axi1_WDATA[159]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[158]' wire 'axi1_WDATA[158]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[157]' wire 'axi1_WDATA[157]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[156]' wire 'axi1_WDATA[156]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[155]' wire 'axi1_WDATA[155]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[154]' wire 'axi1_WDATA[154]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[153]' wire 'axi1_WDATA[153]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[152]' wire 'axi1_WDATA[152]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[151]' wire 'axi1_WDATA[151]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[150]' wire 'axi1_WDATA[150]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[149]' wire 'axi1_WDATA[149]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[148]' wire 'axi1_WDATA[148]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[147]' wire 'axi1_WDATA[147]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[146]' wire 'axi1_WDATA[146]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[145]' wire 'axi1_WDATA[145]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[144]' wire 'axi1_WDATA[144]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[143]' wire 'axi1_WDATA[143]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[142]' wire 'axi1_WDATA[142]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[141]' wire 'axi1_WDATA[141]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[140]' wire 'axi1_WDATA[140]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[139]' wire 'axi1_WDATA[139]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[138]' wire 'axi1_WDATA[138]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[137]' wire 'axi1_WDATA[137]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[136]' wire 'axi1_WDATA[136]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[135]' wire 'axi1_WDATA[135]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[134]' wire 'axi1_WDATA[134]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[133]' wire 'axi1_WDATA[133]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[132]' wire 'axi1_WDATA[132]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[131]' wire 'axi1_WDATA[131]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[130]' wire 'axi1_WDATA[130]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[129]' wire 'axi1_WDATA[129]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[128]' wire 'axi1_WDATA[128]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[127]' wire 'axi1_WDATA[127]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[126]' wire 'axi1_WDATA[126]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[125]' wire 'axi1_WDATA[125]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[124]' wire 'axi1_WDATA[124]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[123]' wire 'axi1_WDATA[123]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[122]' wire 'axi1_WDATA[122]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[121]' wire 'axi1_WDATA[121]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[120]' wire 'axi1_WDATA[120]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[119]' wire 'axi1_WDATA[119]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[118]' wire 'axi1_WDATA[118]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[117]' wire 'axi1_WDATA[117]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[116]' wire 'axi1_WDATA[116]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[115]' wire 'axi1_WDATA[115]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[114]' wire 'axi1_WDATA[114]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[113]' wire 'axi1_WDATA[113]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[112]' wire 'axi1_WDATA[112]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[111]' wire 'axi1_WDATA[111]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[110]' wire 'axi1_WDATA[110]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[109]' wire 'axi1_WDATA[109]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[108]' wire 'axi1_WDATA[108]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[107]' wire 'axi1_WDATA[107]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[106]' wire 'axi1_WDATA[106]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[105]' wire 'axi1_WDATA[105]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[104]' wire 'axi1_WDATA[104]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[103]' wire 'axi1_WDATA[103]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[102]' wire 'axi1_WDATA[102]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[101]' wire 'axi1_WDATA[101]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[100]' wire 'axi1_WDATA[100]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[99]' wire 'axi1_WDATA[99]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[98]' wire 'axi1_WDATA[98]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[97]' wire 'axi1_WDATA[97]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[96]' wire 'axi1_WDATA[96]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[95]' wire 'axi1_WDATA[95]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[94]' wire 'axi1_WDATA[94]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[93]' wire 'axi1_WDATA[93]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[92]' wire 'axi1_WDATA[92]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[91]' wire 'axi1_WDATA[91]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[90]' wire 'axi1_WDATA[90]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[89]' wire 'axi1_WDATA[89]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[88]' wire 'axi1_WDATA[88]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[87]' wire 'axi1_WDATA[87]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[86]' wire 'axi1_WDATA[86]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[85]' wire 'axi1_WDATA[85]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[84]' wire 'axi1_WDATA[84]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[83]' wire 'axi1_WDATA[83]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[82]' wire 'axi1_WDATA[82]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[81]' wire 'axi1_WDATA[81]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[80]' wire 'axi1_WDATA[80]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[79]' wire 'axi1_WDATA[79]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[78]' wire 'axi1_WDATA[78]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[77]' wire 'axi1_WDATA[77]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[76]' wire 'axi1_WDATA[76]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[75]' wire 'axi1_WDATA[75]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[74]' wire 'axi1_WDATA[74]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[73]' wire 'axi1_WDATA[73]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[72]' wire 'axi1_WDATA[72]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[71]' wire 'axi1_WDATA[71]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[70]' wire 'axi1_WDATA[70]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[69]' wire 'axi1_WDATA[69]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[68]' wire 'axi1_WDATA[68]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[67]' wire 'axi1_WDATA[67]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[66]' wire 'axi1_WDATA[66]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[65]' wire 'axi1_WDATA[65]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[64]' wire 'axi1_WDATA[64]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[63]' wire 'axi1_WDATA[63]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[62]' wire 'axi1_WDATA[62]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[61]' wire 'axi1_WDATA[61]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[60]' wire 'axi1_WDATA[60]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[59]' wire 'axi1_WDATA[59]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[58]' wire 'axi1_WDATA[58]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[57]' wire 'axi1_WDATA[57]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[56]' wire 'axi1_WDATA[56]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[55]' wire 'axi1_WDATA[55]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[54]' wire 'axi1_WDATA[54]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[53]' wire 'axi1_WDATA[53]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[52]' wire 'axi1_WDATA[52]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[51]' wire 'axi1_WDATA[51]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[50]' wire 'axi1_WDATA[50]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[49]' wire 'axi1_WDATA[49]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[48]' wire 'axi1_WDATA[48]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[47]' wire 'axi1_WDATA[47]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[46]' wire 'axi1_WDATA[46]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[45]' wire 'axi1_WDATA[45]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[44]' wire 'axi1_WDATA[44]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[43]' wire 'axi1_WDATA[43]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[42]' wire 'axi1_WDATA[42]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[41]' wire 'axi1_WDATA[41]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[40]' wire 'axi1_WDATA[40]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[39]' wire 'axi1_WDATA[39]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[38]' wire 'axi1_WDATA[38]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[37]' wire 'axi1_WDATA[37]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[36]' wire 'axi1_WDATA[36]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[35]' wire 'axi1_WDATA[35]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[34]' wire 'axi1_WDATA[34]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[33]' wire 'axi1_WDATA[33]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[32]' wire 'axi1_WDATA[32]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[31]' wire 'axi1_WDATA[31]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[30]' wire 'axi1_WDATA[30]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[29]' wire 'axi1_WDATA[29]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[28]' wire 'axi1_WDATA[28]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[27]' wire 'axi1_WDATA[27]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[26]' wire 'axi1_WDATA[26]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[25]' wire 'axi1_WDATA[25]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[24]' wire 'axi1_WDATA[24]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[23]' wire 'axi1_WDATA[23]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[22]' wire 'axi1_WDATA[22]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[21]' wire 'axi1_WDATA[21]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[20]' wire 'axi1_WDATA[20]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[19]' wire 'axi1_WDATA[19]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[18]' wire 'axi1_WDATA[18]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[17]' wire 'axi1_WDATA[17]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[16]' wire 'axi1_WDATA[16]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[15]' wire 'axi1_WDATA[15]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[14]' wire 'axi1_WDATA[14]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[13]' wire 'axi1_WDATA[13]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[12]' wire 'axi1_WDATA[12]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[11]' wire 'axi1_WDATA[11]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[10]' wire 'axi1_WDATA[10]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[9]' wire 'axi1_WDATA[9]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[8]' wire 'axi1_WDATA[8]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[7]' wire 'axi1_WDATA[7]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[6]' wire 'axi1_WDATA[6]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[5]' wire 'axi1_WDATA[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[4]' wire 'axi1_WDATA[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[3]' wire 'axi1_WDATA[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[2]' wire 'axi1_WDATA[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[1]' wire 'axi1_WDATA[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WDATA[0]' wire 'axi1_WDATA[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WLAST' wire 'axi1_WLAST' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[63]' wire 'axi1_WSTRB[63]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[62]' wire 'axi1_WSTRB[62]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[61]' wire 'axi1_WSTRB[61]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[60]' wire 'axi1_WSTRB[60]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[59]' wire 'axi1_WSTRB[59]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[58]' wire 'axi1_WSTRB[58]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[57]' wire 'axi1_WSTRB[57]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[56]' wire 'axi1_WSTRB[56]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[55]' wire 'axi1_WSTRB[55]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[54]' wire 'axi1_WSTRB[54]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[53]' wire 'axi1_WSTRB[53]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[52]' wire 'axi1_WSTRB[52]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[51]' wire 'axi1_WSTRB[51]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[50]' wire 'axi1_WSTRB[50]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[49]' wire 'axi1_WSTRB[49]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[48]' wire 'axi1_WSTRB[48]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[47]' wire 'axi1_WSTRB[47]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[46]' wire 'axi1_WSTRB[46]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[45]' wire 'axi1_WSTRB[45]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[44]' wire 'axi1_WSTRB[44]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[43]' wire 'axi1_WSTRB[43]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[42]' wire 'axi1_WSTRB[42]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[41]' wire 'axi1_WSTRB[41]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[40]' wire 'axi1_WSTRB[40]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[39]' wire 'axi1_WSTRB[39]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[38]' wire 'axi1_WSTRB[38]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[37]' wire 'axi1_WSTRB[37]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[36]' wire 'axi1_WSTRB[36]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[35]' wire 'axi1_WSTRB[35]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[34]' wire 'axi1_WSTRB[34]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[33]' wire 'axi1_WSTRB[33]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[32]' wire 'axi1_WSTRB[32]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[31]' wire 'axi1_WSTRB[31]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[30]' wire 'axi1_WSTRB[30]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[29]' wire 'axi1_WSTRB[29]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[28]' wire 'axi1_WSTRB[28]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[27]' wire 'axi1_WSTRB[27]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[26]' wire 'axi1_WSTRB[26]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[25]' wire 'axi1_WSTRB[25]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[24]' wire 'axi1_WSTRB[24]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[23]' wire 'axi1_WSTRB[23]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[22]' wire 'axi1_WSTRB[22]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[21]' wire 'axi1_WSTRB[21]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[20]' wire 'axi1_WSTRB[20]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[19]' wire 'axi1_WSTRB[19]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[18]' wire 'axi1_WSTRB[18]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[17]' wire 'axi1_WSTRB[17]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[16]' wire 'axi1_WSTRB[16]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[15]' wire 'axi1_WSTRB[15]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[14]' wire 'axi1_WSTRB[14]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[13]' wire 'axi1_WSTRB[13]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[12]' wire 'axi1_WSTRB[12]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[11]' wire 'axi1_WSTRB[11]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[10]' wire 'axi1_WSTRB[10]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[9]' wire 'axi1_WSTRB[9]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[8]' wire 'axi1_WSTRB[8]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[7]' wire 'axi1_WSTRB[7]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[6]' wire 'axi1_WSTRB[6]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[5]' wire 'axi1_WSTRB[5]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[4]' wire 'axi1_WSTRB[4]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[3]' wire 'axi1_WSTRB[3]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[2]' wire 'axi1_WSTRB[2]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[1]' wire 'axi1_WSTRB[1]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WSTRB[0]' wire 'axi1_WSTRB[0]' is not driven.
+[EFX-0256 WARNING] The primary output port 'axi1_WVALID' wire 'axi1_WVALID' is not driven.
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[7]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[6]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[5]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[4]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[3]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[2]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[1]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_4[0]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[7]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[6]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[5]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[4]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[3]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[2]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[1]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_5[0]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_6[7]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_6[6]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_6[5]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0200 WARNING] Removing redundant signal : Rx_HS_D_6[4]. (H:/jichuang/V0.1/2ChMIPICSI_2ChMIPIDSI_Demo_Test\ip/csi_rx_controller\csi_rx_controller.sv:6308)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[7]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[6]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[5]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[4]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[3]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[2]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[1]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_4[0]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_5[7]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0201 WARNING] Re-wiring to GND non-driven net 'inst_efx_csi2_rx.Rx_HS_D_5[6]'. (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\mipi_csi\soft_mipi_rx_top.v:124)
+[EFX-0657 WARNING] Mapping into logic memory block 'fifo1' (32 bits) (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\top.v:650) because size is too small (<=64)
+[EFX-0657 WARNING] Mapping into logic memory block 'fifo2' (32 bits) (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\top.v:658) because size is too small (<=64)

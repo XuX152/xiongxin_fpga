@@ -1,0 +1,14 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 02, 2026 00:04:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'rgb_2pix_to_1pix' (VERI-1063) (H:\jichuang\V0.1\2ChMIPICSI_2ChMIPIDSI_Demo_Test\src\top.v:1493)
+[EFX-0021 ERROR] Elaboration of module 'top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 02, 2026 00:06:57
+///////////////////////////////////
+

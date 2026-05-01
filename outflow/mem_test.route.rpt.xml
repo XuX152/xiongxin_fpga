@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<efx:tool_report xmlns:efx="http://www.efinixinc.com/tool_report" date="2026-05-02T00:11:23+0800" project="mem_test" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.efinixinc.com/tool_report tool_report.xsd">
+
+  <efx:group name="System Resources">
+    <efx:group_data info="runtime" name="packing" severity="info" value="0|0:0:2"/>
+    <efx:group_data info="runtime" name="placement" severity="info" value="0|0:0:54"/>
+    <efx:group_data info="runtime" name="routing" severity="info" value="0|0:0:29"/>
+    <efx:group_data info="runtime" name="Latest PnR Run" severity="info" value="0|0:1:53"/>
+    <efx:group_data info="peak_rr" name="Peak RSS" severity="info" value="1192.8 MB"/>
+  </efx:group>
+
+  <efx:group name="Interface">
+    <efx:group_data name="Missing Interface Pins" severity="info" value="570"/>
+    <efx:group_data name="Unassigned Core Pins" severity="error" value="1"/>
+  </efx:group>
+
+  <efx:group name="Core Resources">
+    <efx:group_data name="Inputs" severity="info" value="646 / 4370"/>
+    <efx:group_data name="Outputs" severity="info" value="1708 / 5891"/>
+    <efx:group_data name="XLRs" severity="info" value="34916 / 362880"/>
+    <efx:group_data name="Clocks" severity="info" value="14 / 96"/>
+    <efx:group_data name="Memory Blocks" severity="info" value="334 / 2688"/>
+    <efx:group_data name="DSP Blocks" severity="info" value="0 / 1344"/>
+  </efx:group>
+
+  <efx:group name="Timing">
+    <efx:group_data name="Worst Negative Slack (WNS)" severity="error" value="-1.608 ns"/>
+    <efx:group_data name="Worst Hold Slack (WHS)" severity="info" value="0.026 ns"/>
+    <efx:group_data name="CLK_5M" severity="info" value="258.665 MHz"/>
+    <efx:group_data name="axi0_ACLK" severity="info" value="252.717 MHz"/>
+    <efx:group_data name="i_fb_clk" severity="info" value="229.305 MHz"/>
+    <efx:group_data name="mipi_dphy_tx_SLOWCLK" severity="info" value="193.087 MHz"/>
+    <efx:group_data name="mipi_clk" severity="info" value="214.823 MHz"/>
+    <efx:group_data name="i_sysclk_div2" severity="info" value="144.092 MHz"/>
+    <efx:group_data name="hdmi_tx_slow_clk" severity="info" value="224.820 MHz"/>
+    <efx:group_data name="mipi_rx_ck0_CLKOUT" severity="info" value="213.311 MHz"/>
+    <efx:group_data name="mipi_rx_ck1_CLKOUT" severity="info" value="202.224 MHz"/>
+  </efx:group>
+
+</efx:tool_report>
